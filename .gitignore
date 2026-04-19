@@ -1,0 +1,30 @@
+# Local build outputs
+/build/
+/out/
+
+# Third-party dependency checked out locally for this project
+/spdlog/
+
+# CMake generated files
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+CTestTestfile.cmake
+CPackConfig.cmake
+CPackSourceConfig.cmake
+Testing/
+CMakeFiles/
+
+# Visual Studio generated files
+/.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE/editor temporary files
+*.tmp
+*.log
+*.swp
